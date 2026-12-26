@@ -17,14 +17,14 @@
 <meta property="og:site_name" content="Guitar Chords">
 <meta property="og:title" content="Guitar Chords">
 <meta property="og:description" content="Look up how any guitar chord looks — diagram and tablature, variations up and down the neck, and hear it strummed.">
-<meta property="og:url" content="https://guitar-chords.vercel.app/">
-<meta property="og:image" content="https://guitar-chords.vercel.app/og-image.png">
+<meta property="og:url" content="https://guitar-chords-phi.vercel.app/">
+<meta property="og:image" content="https://guitar-chords-phi.vercel.app/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Guitar Chords">
 <meta name="twitter:description" content="Look up how any guitar chord looks — diagram and tablature, variations up and down the neck, and hear it strummed.">
-<meta name="twitter:image" content="https://guitar-chords.vercel.app/og-image.png">
+<meta name="twitter:image" content="https://guitar-chords-phi.vercel.app/og-image.png">
 <script src="/analytics.js" data-app="guitar-chords" defer></script>
 <title>Guitar Chords</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -935,7 +935,7 @@ scrim.addEventListener("click",function(){setDrawer(false);});
 function shareStatus(msg){$("shareStatus").textContent=msg||"";}
 $("shareBtn").addEventListener("click",function(){
   shareStatus("");
-  var data={title:"Guitar Chords",text:"Guitar Chords — look up how any chord looks, in diagram and tab, and hear it strummed.",url:"https://guitar-chords.vercel.app/"};
+  var data={title:"Guitar Chords",text:"Guitar Chords — look up how any chord looks, in diagram and tab, and hear it strummed.",url:"https://guitar-chords-phi.vercel.app/"};
   if(navigator.share){
     navigator.share(data).catch(function(err){
       if(err&&err.name!=="AbortError")copyShareText(data.text+" "+data.url);
